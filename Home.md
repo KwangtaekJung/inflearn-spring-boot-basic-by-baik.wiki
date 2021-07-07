@@ -62,7 +62,7 @@ Spring-Boot-Devtools
 스프링 데이터 10부: MongoDB  
 스프링 데이터 11부: Neo4j  
 스프링 데이터 12부: 정리  
-스프링 시큐리티 1부: Starter-Security  
+[[스프링 시큐리티 1부: Starter-Security]]  
 스프링 시큐리티 2부: 시큐리티 설정 커스터마이징  
 스프링 REST 클라이언트 1부: RestTemplate과 WebClient  
 스프링 REST 클라이언트 2부: 커스터마이징  
