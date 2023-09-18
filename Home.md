@@ -44,6 +44,7 @@
   - application 실행한 후 뭔가 더 실행하고 싶을 때
     - ApplicationRunner 또는 CommandLineRunner
 - 외부 설정 1부
+  - https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#features.external-config
   - 사용할 수 있는 외부 설정
     - properties: Spring Boot가 읽어 들이는 파일 
     - yaml
