@@ -32,10 +32,48 @@
 ### 섹션 3. 4부 스프링 부트 활용
 - 스프링 부트 활용 소개  
 - SpringApplication 1부  
-- SpringApplication 2부  
-- 외부 설정 1부  
-- 외부 설정 2부 (1)  
-- 외부 설정 2부 (2)  
+- SpringApplication 2부 
+  - ApplicationEvent 등록
+    - public class SampleListener implements ApplicatinoListener<ApplicatinoStartingEvent>
+    - public class SampleListener implements ApplicatinoListener<ApplicatinoStaredEvent>
+  - WebApplicationType 설정
+    - WebApplicationType.SERVLET
+  - ApplicatinoArguments 사용하기
+    - Application Argument : java -jar 실행 시 `--` 옵션으로 넘겨준 것
+    - `-D` 옵션으로 넘겨준 값은 ApplicationArguments가 아니다. (VM Option)
+  - application 실행한 후 뭔가 더 실행하고 싶을 때
+    - ApplicationRunner 또는 CommandLineRunner
+- 외부 설정 1부
+  - 사용할 수 있는 외부 설정
+    - properties: Spring Boot가 읽어 들이는 파일 
+    - yaml
+    - Environment Variable
+    - Command Line Argument
+  - Property 우선 순위
+    - 홈 디렉토리에 있는 spring-boot-dev-tools.properties
+    - 테스트에 있는 @TestPropertySource
+    - @SpringBootTest 애노테이션의 properties 애트리뷰트
+    - Command Line Argument
+    - SPRING_APPLICATION_JSON (환경 변수 또는 시스템 프로티)에 들어 있는 프로퍼티
+    - ServletConfig 파라미터
+    - ServletContext 파라미터
+    - java:comp/env JNDI 애트리뷰트
+    - System.getProperties() 자바 시스템 프로퍼티
+    - OS 환경 변수
+    - RandomValuePropertySource
+    - JAR 밖에 있는 특정 프로파일 용 application properties
+    - JAR 안에 있는 특정 프로파일 용 application properties
+    - JAR 밖에 있는 application properties
+    - JAR 안에 있는 application properties
+    - @PropertySource
+    - 기본 프로퍼티 (SpringApplication.setDefaultProperties)
+  - application.properties 우선 순위
+    - file:./config/
+    - file:./
+    - classpath:/config/
+    - classpath:/
+- 외부 설정 2부 (1)
+- 외부 설정 2부 (2)
 - 프로파일  
 - [[로깅]]  
   - 로깅 1부: 스프링 부트 기본 로거 설정  
