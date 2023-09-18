@@ -59,7 +59,7 @@
     - ServletConfig 파라미터
     - ServletContext 파라미터
     - java:comp/env JNDI 애트리뷰트
-    - System.getProperties() 자바 시스템 프로퍼티
+    - System.getProperties() 자바 시스템 프로퍼티 `=> -D 옵션으로 설정한 VM Option도 System Property 이다.`
     - OS 환경 변수
     - RandomValuePropertySource
     - JAR 밖에 있는 특정 프로파일 용 application properties
