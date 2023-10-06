@@ -74,6 +74,11 @@
     - classpath:/config/
     - classpath:/
 - 외부 설정 2부 (1)
+  - @ConfigurationProperties
+    - 여러 properties를 묶어서 읽어 올 수 있도록 한다. 클래스를 선언한다. (ex MyProperties.class)
+    - @Component를 붙여서 Spring Bean으로 등록한다.
+  - @EnableConfigurationProperties(MyProperties.class)
+    - ConfigurationProperties를 사용할 수 있도록 해준다. (기본으로 설정되어 있어서 별도로 선언해주지 않아도 된다.)
 - 외부 설정 2부 (2)
 - 프로파일  
 - [[로깅]]  
