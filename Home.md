@@ -19,7 +19,14 @@
 ### 섹션 2. 3부 스프링 부트 원리
 - 의존성 관리 이해  
 - 의존성 관리 응용  
-- 자동 설정 이해  
+- 자동 설정 이해
+  - 1단계: @ComponentScan
+    - @ComponentScan과 동일 package에 아래 annotation이 붙은 객체를 Bean으로 도
+    - @Component
+    - @Configuration, @Repository, @Service @Controller @RestController
+  - 2단계: @EnableAutoConfiguration
+    - spring-boot-autoconfigure 라이브러리 내 spring.factories에 정의되어 있는 configuration 파일들을 읽고 대상들을 등록해준다.
+    - 
 - 자동 설정 만들기 1부: Starter와 AutoConfigure  
 - 자동 설정 만들기 2부: @ConfigurationProperties  
 - 내장 웹 서버 이해  
