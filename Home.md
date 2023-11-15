@@ -29,7 +29,28 @@
 - 자동 설정 만들기 1부: Starter와 AutoConfigure
   - xxx-spring-boot-autoconfigurer 모듈: 자동 설정
   - xxx-spring-boot-starter 모듈: 필요한 의존성 정의
-- 자동 설정 만들기 2부: @ConfigurationProperties  
+- 자동 설정 만들기 2부: @ConfigurationProperties
+  - 덮어 쓰기 방지하기
+    - autoconfigure에 @ConditionalOnMissingBean으로 선언되어 있어야 한다.
+    - Bean을 직접 정의한다.
+      - Bean 재정의 하지 않고 하는 방법
+        - @ConfigurationProperties를 이용하여 원하는 값만 재설정한다. (by properties or yml 파일)
+        - autoconfigure에는 @EnableConfigurationProperties를 붙이고 @Bean에서 해당 property 객체를 주입받아서 사용한다.
+```
+@Configurtion
+@EnableConfigurationProperties(MyProperties.class)
+public class MyAutoConfiguration {
+  
+  @Bean
+  @ConditionalOnMissingBean
+  public MyConfiguration myConfiguration(MyProperties properties) {
+    MyConfiguration myConfiguration = new MyConfiguration();
+    myConfiguration.setAAA(properties.getAAA());
+    myConfiguration.setBBB(properties.getBBB());
+    return myConfiguration;
+  }
+}
+```
 - 내장 웹 서버 이해  
 - 내장 웹 서버 응용 1부 : 컨테이너와 포트  
 - 내장 웹 서버 응용 2부 : HTTPS와 HTTP2  
