@@ -18,6 +18,7 @@
 
 ### 섹션 2. 3부 스프링 부트 원리
 - 의존성 관리 이해
+  - https://docs.spring.io/spring-boot/docs/3.1.3/reference/html/using.html#using.build-systems.dependency-management
 - 의존성 관리 응용
 - 자동 설정 이해
   - 1단계: @ComponentScan
